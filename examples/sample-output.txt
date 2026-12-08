@@ -1,0 +1,29 @@
+﻿Enter number of memory blocks: Enter memory block sizes:
+Memory block B1 size: Memory block B2 size: Memory block B3 size: Memory block B4 size: Memory block B5 size: Enter number of processes: Enter process sizes:
+Process P1 size: Process P2 size: Process P3 size: Process P4 size: 
+FIRST FIT
+--------------------------------------
+Process	Size	Block
+--------------------------------------
+P1	212	B2
+P2	417	B5
+P3	112	B2
+P4	426	Not Allocated
+
+BEST FIT
+--------------------------------------
+Process	Size	Block
+--------------------------------------
+P1	212	B4
+P2	417	B2
+P3	112	B3
+P4	426	B5
+
+WORST FIT
+--------------------------------------
+Process	Size	Block
+--------------------------------------
+P1	212	B5
+P2	417	B2
+P3	112	B5
+P4	426	Not Allocated
